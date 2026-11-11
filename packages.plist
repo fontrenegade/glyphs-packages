@@ -5348,6 +5348,31 @@
 				};
 				minVersion = "4000";
 			},
+			{
+				titles = {
+					en = "Font Analyzer – Free";
+				};
+				url = "https://github.com/fontrenegade/FontAnalyzer-Glyphs";
+				path = "FontAnalyzerFree.glyphsPalette";
+				screenshot = "https://fontanalyzer.app/static/downloads/FontAnalyzerFree-screenshot.png";
+				descriptions = {
+					en = "*Palette (Window > Palette):* sends the open font to [Font Analyzer](https://fontanalyzer.app) and checks it for technical errors and warnings. Pick one of four analyses (Beginner, Designer, Engineer, Workshop) and static OTF, static TTF or the Variable Font Settings, then click *Send to Font Analyzer*. The active instances are exported to a temporary folder and uploaded; Glyphs notifies you when the results are ready and *Open Results* opens them in the browser. No account needed. Requires the Python and Vanilla modules.";
+				};
+				maxVersion = "3799";
+			},
+			{
+				titles = {
+					en = "Font Analyzer – Free";
+				};
+				url = "https://github.com/fontrenegade/FontAnalyzer-Glyphs";
+				archiveURL = "https://fontanalyzer.app/static/downloads/FontAnalyzerFree-Glyphs4.zip";
+				path = "FontAnalyzerFreeG4.glyphsPalette";
+				screenshot = "https://fontanalyzer.app/static/downloads/FontAnalyzerFree-screenshot.png";
+				descriptions = {
+					en = "*Palette (Window > Palette):* sends the open font to [Font Analyzer](https://fontanalyzer.app) and checks it for technical errors and warnings. Pick one of four analyses (Beginner, Designer, Engineer, Workshop) and static OTF, static TTF or the Variable Font Settings, then click *Send to Font Analyzer*. The active instances are exported to a temporary folder and uploaded; Glyphs notifies you when the results are ready and *Open Results* opens them in the browser. No account needed. Requires the Python and Vanilla modules.";
+				};
+				minVersion = "3877";
+			},
 		);
 	};
 }
